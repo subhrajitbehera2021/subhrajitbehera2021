@@ -6,7 +6,7 @@
 ## 🚀 About Me
 - 🔭 I’m currently working on: DTL_Byte project
 - 🌱 I’m learning: React / Node / AI
-- 👨‍💻 All of my projects: [Portfolio Link]
+- 👨‍💻 All of my projects: [https://portfolio-two-delta-uilv0ik8tf.vercel.app/]
 - 📫 How to reach me: subhrajitbehera2021@gmail.com
 
 ---
@@ -29,5 +29,5 @@
 ---
 
 ## 🌐 Connect with me
-[LinkedIn]() | [Portfolio](#)## Hi there 👋
+[LinkedIn](linkedin.com/in/subhrajit-behera-764709310) | [Portfolio](https://portfolio-two-delta-uilv0ik8tf.vercel.app/)
 
