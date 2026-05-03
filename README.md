@@ -12,8 +12,8 @@
 ---
 
 ## 🛠️ Tech Stack
-- 💻 Languages: C, C++, JavaScript, PHP
-- 🌐 Web: HTML, CSS
+- 💻 Languages: C, C++, Python, PHP
+- 🌐 Web: HTML, CSS, JavaScript
 - 🗄️ Database: MySQL, Mangodb
 
 ---
